@@ -9,7 +9,7 @@
   let deadline = 0;
   let timeLabel;
   let board, status, nextBtn;
-  let words = []; // slova kteera tam jeste nebyly
+  let words = []; // slova ktera tam jeste nebyly
   let allWords = [];
   let selected = null;
   let found = 0;
