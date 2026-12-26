@@ -1,0 +1,2 @@
+//seznam her
+const games = [];

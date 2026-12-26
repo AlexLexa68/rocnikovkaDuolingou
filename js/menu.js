@@ -20,9 +20,18 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="fill" style="width: ${item.progress}%"></div>  
           </div>
         </div>
-        <button class="btn">${btnText}</button>
+        <button type="button" class="btn" data-id="${item.id}">${btnText}</button>
       </div>
     `;
     cardsGrid.innerHTML += cardHTML;
+  });
+
+  // jeden listener na vsechny tlacitka - kdyz kliknu na tlacitko tak se do rocniku ulozi cislo kolikaty rocnik to je potreba do miniher kde to opennu podle rocniku
+  cardsGrid.addEventListener("click", (event) => {
+    const button = event.target.closest(".btn");
+    if (!button) return;
+
+    const rocnik = rocnikData.find((r) => r.id === Number(button.dataset.id));
+    gameScreen.open(rocnik);
   });
 });
