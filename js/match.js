@@ -5,18 +5,18 @@
   const SECONDS = 15;
   const START_POINTS = 10;
   let set = 1;
-  let timerId = null; // odpočet
+  let timerId = null; // odpocet
   let deadline = 0;
   let timeLabel;
   let board, status, nextBtn;
-  let words = []; // slovíčka, která ještě nebyla ve hře
+  let words = []; // slova kteera tam jeste nebyly
   let allWords = [];
   let selected = null;
   let found = 0;
   let mistakes = 0;
   let roundSize = 0;
 
-  // Fisher–Yates
+  // Fisher–Yates - shuffle
   function shuffle(array) {
     const a = [...array];
     for (let i = a.length - 1; i > 0; i--) {
