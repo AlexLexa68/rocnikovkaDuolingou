@@ -1,4 +1,6 @@
 @import "./menu.css";
+@import "./match.css";
+@import "./screen.css";
 
 * {
   box-sizing: border-box;
